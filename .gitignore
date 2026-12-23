@@ -1,0 +1,10 @@
+# Claves privadas: nunca subir
+.env
+
+# Caché de Python
+__pycache__/
+*.pyc
+
+# Entorno virtual
+.venv/
+venv/
